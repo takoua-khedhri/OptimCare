@@ -18,7 +18,7 @@ A Flutter + Firebase app (Android and web) that helps nurses follow hospitalised
 
 - Flutter / Dart (SDK ^3.7.2), French UI (`flutter_localizations`)
 - Firebase: Authentication, Cloud Firestore, Hosting (web)
-- Packages: `pdf`, `printing`, `flutter_screenutil`, `intl`, `reorderables`, `flutter_launcher_icons`
+- Packages: `pdf`, `printing`, `intl`, `reorderables`, `flutter_launcher_icons`
 
 ## Project structure
 
